@@ -1,0 +1,19 @@
+# Save privately as settings.toml at the board root. Git ignores the real file.
+# Leave the password empty only for an open network.
+METAR_WIFI_SSID = ""
+METAR_WIFI_PASSWORD = ""
+
+# Sample map. Replace IDs in physical DIN-to-DOUT order before commissioning.
+METAR_BANK_A = "KORD,KMDW,KMKE,KMSN,KJFK,KLGA,KEWR,KBOS,KPHL,KBWI,KIAD,KDCA,KATL,KCLT,KMIA,KFLL,KMCO,KTPA,KJAX,KPBI,KDFW,KDAL,KIAH,KHOU,KAUS"
+METAR_BANK_B = "KSAT,KMSY,KMEM,KBNA,KSTL,KMCI,KMSP,KDTW,KCLE,KPIT,KIND,KCVG,KSDF,KDEN,KCOS,KPHX,KLAS,KSLC,KSEA,KPDX,KSFO,KOAK,KSJC,KLAX,KSAN"
+METAR_BANK_C = ""
+METAR_BANK_D = ""
+
+METAR_MODE = "live"                # live, demo, diagnostic
+METAR_POLL_SECONDS = 300           # 60–900
+METAR_MAX_AGE_MINUTES = 120         # 30–360
+METAR_BRIGHTNESS_PERCENT = 15      # 1–100, further limited by current model
+METAR_LED_BUDGET_MA = 1000          # 200–3000 across all LEDs; excludes controller
+METAR_THUNDERSTORMS = 0            # 0 off, 1 amber pulse for reported TS/VCTS
+METAR_TEST_BANK = "A"
+METAR_TEST_PIXEL = 0               # 0 tests the bank, otherwise 1-based pixel

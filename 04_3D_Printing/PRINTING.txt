@@ -1,0 +1,46 @@
+METAR BOARD MAP | REV D | GENERIC PRINT PACKAGE
+For prototype printing — Bambu Lab P1S / PLA prototype
+
+PRINT ONE OF EACH:
+01_Base.stl                         190 x 159 x 48 mm (includes mounting ears)
+02_Lid_Generic.stl       190 x 135 x 5 mm
+03_Wiring_Sled.stl                    94 x 105 x 3 mm
+
+OPTIONAL FIT TESTS (one each):
+04_Optional_Insert_Test.stl           64 x 17 x 9 mm
+05_Optional_Board_Fit_Gauge.stl       64 x 41 x 27 mm
+Insert coupon hole diameters, from left to right: 4.0, 4.2, 4.4, 4.6 mm.
+
+The generic lid is engraved METAR / WEATHER MAP with power and bank labels.
+The lettering is centered in the clear left-hand panel; the original ventilation
+slots and power/bank labels remain in their Rev D locations. Engraving depth 0.6 mm.
+No electronic board model needs to be printed.
+
+BAMBU STUDIO
+1. Extract this ZIP to a folder.
+2. Select the actual P1S printer, installed nozzle and matching PLA profile.
+3. Import the STL files as separate objects (millimeters). Do not rescale.
+4. Print the base with its open side facing up. The lid is already exported
+   with its engraved exterior face down and alignment rails up. Keep the
+   wiring sled flat. Print on separate plates if needed.
+5. Suggested starting settings: 0.4 mm nozzle, 0.20 mm layer height,
+   4 wall loops, 5-6 top/bottom layers, 25% gyroid infill. Use a 5 mm brim
+   if adhesion requires it. Follow the filament maker's temperature settings.
+   For PLA on an enclosed P1S, follow Bambu's ventilation/cooling guidance.
+6. Slice and inspect all layers, including small underside screw recesses,
+   ventilation slots and the lid lettering. Use local supports only where the
+   slicer shows unsupported features; avoid filling mounting holes or vents.
+7. Optional: contrast-fill the engraved lettering with white paint after printing.
+   A multicolor print is not required; this package does not contain AMS settings.
+
+Overall assembled envelope: 190 x 159 x 51 mm (including mounting tabs).
+Each part fits the nominal 256 x 256 mm P1S plate individually. Slicer checks
+remain necessary for actual plate restrictions, brim and support clearances.
+
+IMPORTANT: UNPOWERED PROTOTYPE / FIT TEST ONLY.
+The board mount uses the vendor-derived Rev D hole pattern. The generic Rev D lid is the original manufacturer-neutral enclosure design. See Rev D geometry checks for modeled intersections. All five exported meshes are watertight and
+single-component. This is not a sliced G-code file or a physical print test.
+Check actual board, screws, insert fit, plug accessibility and wiring hardware
+before final installation. The enclosure has not passed thermal, electrical or
+flammability validation. Keep the AC supply external. Do not authorize permanent
+energized PLA installation until measured thermal and electrical tests pass.

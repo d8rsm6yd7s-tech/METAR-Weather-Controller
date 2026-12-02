@@ -1,0 +1,2 @@
+Adafruit Sparkle Motion PCB snapshot: 7a45f900d6ce0c1d60d67a9efbbba6dbd55ef31a
+https://github.com/adafruit/Adafruit-Sparkle-Motion-PCB/tree/7a45f900d6ce0c1d60d67a9efbbba6dbd55ef31a

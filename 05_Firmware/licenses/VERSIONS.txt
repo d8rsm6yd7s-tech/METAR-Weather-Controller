@@ -1,0 +1,14 @@
+Adafruit CircuitPython 10.x bundle 20261126
+https://github.com/adafruit/Adafruit_CircuitPython_Bundle/releases/tag/20261126
+
+neopixel 6.4.2: https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel/tree/6.4.2
+SHA-256 23d8de990aba5563d1955b11297b40104914de90187752d32e61e15af1e26a51
+
+adafruit_ntp 3.4.1: https://github.com/adafruit/Adafruit_CircuitPython_NTP/tree/3.4.1
+SHA-256 a88a4941a1b32558649fc07aec5899d08e32ea0b445eeb1aa3d25198d04059c6
+
+adafruit_requests 4.1.18: https://github.com/adafruit/Adafruit_CircuitPython_Requests/tree/4.1.18
+SHA-256 a450215422607d333f2c31db84a3e5f41e0f64773a4d7374e1e4c817e2786808
+
+adafruit_connection_manager 3.1.8: https://github.com/adafruit/Adafruit_CircuitPython_ConnectionManager/tree/3.1.8
+SHA-256 ce9fcb2120c883a00b3c17913653a00f7ead9db65d37100ae27c897ac7622319

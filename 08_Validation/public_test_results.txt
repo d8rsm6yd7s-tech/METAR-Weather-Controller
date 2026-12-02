@@ -1,0 +1,26 @@
+test_bom_structure_excludes_external_and_hidden_content (test_engineering.EngineeringTests.test_bom_structure_excludes_external_and_hidden_content) ... ok
+test_pcb_mounting_holes_match_handoff (test_engineering.EngineeringTests.test_pcb_mounting_holes_match_handoff) ... ok
+test_public_engineering_files_match_manifest (test_engineering.EngineeringTests.test_public_engineering_files_match_manifest) ... ok
+test_public_prints_are_closed_and_match_extents (test_engineering.EngineeringTests.test_public_prints_are_closed_and_match_extents) ... ok
+test_airport_limit_and_normalization (test_metar.ConfigTests.test_airport_limit_and_normalization) ... ok
+test_example_uses_blank_credentials_and_valid_settings (test_metar.ConfigTests.test_example_uses_blank_credentials_and_valid_settings) ... ok
+test_invalid_options (test_metar.ConfigTests.test_invalid_options) ... ok
+test_latest_unknown_stale_and_malformed_observations (test_metar.DisplayTests.test_latest_unknown_stale_and_malformed_observations) ... ok
+test_station_order_and_colors (test_metar.DisplayTests.test_station_order_and_colors) ... ok
+test_boot_render_disconnect_and_recover (test_metar.FirmwareTests.test_boot_render_disconnect_and_recover) ... ok
+test_50_airports_in_order_with_bounded_requests (test_metar.PollTests.test_50_airports_in_order_with_bounded_requests) ... ok
+test_partial_outage_and_no_data (test_metar.PollTests.test_partial_outage_and_no_data) ... ok
+test_rate_limit_stops_poll (test_metar.PollTests.test_rate_limit_stops_poll) ... ok
+test_http_dashboard_and_api (test_simulator.DashboardHTTPTests.test_http_dashboard_and_api) ... ok
+test_current_caps_and_four_banks (test_simulator.SimulatorTests.test_current_caps_and_four_banks) ... ok
+test_diagnostic_bank_and_one_pixel (test_simulator.SimulatorTests.test_diagnostic_bank_and_one_pixel) ... ok
+test_live_worker_recovers_and_throttles_refresh (test_simulator.SimulatorTests.test_live_worker_recovers_and_throttles_refresh) ... ok
+test_persistence_rejects_duplicates_and_secrets (test_simulator.SimulatorTests.test_persistence_rejects_duplicates_and_secrets) ... ok
+test_repeated_state_and_configuration_restores (test_simulator.SimulatorTests.test_repeated_state_and_configuration_restores) ... ok
+test_scenarios_and_restart (test_simulator.SimulatorTests.test_scenarios_and_restart) ... ok
+test_thunderstorm_token_and_pulse (test_simulator.SimulatorTests.test_thunderstorm_token_and_pulse) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.475s
+
+OK

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>METAR Controller</title>
+<link rel="stylesheet" href="/style.css">
+<script defer src="/app.js"></script>
+<script defer src="/device.js"></script>
+</head>
+<body>
+<header><div class="shell mast"><div><p class="eyebrow">AVIATION WEATHER DISPLAY</p><h1>METAR Controller</h1></div>
+<nav aria-label="Dashboard"><a href="#overview">Overview</a><a href="#configuration">Configuration</a><a href="#support">Support</a></nav></div></header>
+<main class="shell">
+<section id="overview" aria-labelledby="overview-title">
+<div class="section-head"><div><p class="eyebrow">STATION NETWORK</p><h2 id="overview-title">Operations overview</h2></div><strong id="mode" class="badge">Connecting</strong></div>
+<p id="notice" role="status">Connecting to the local simulator.</p>
+<div class="metrics">
+<div><span>Controller</span><strong id="controller">—</strong></div>
+<div><span>Internet</span><strong id="internet">—</strong></div>
+<div><span>Last NOAA update</span><strong id="last">—</strong></div>
+<div><span>Next NOAA poll</span><strong id="next">—</strong></div>
+<div><span>Firmware logic</span><strong id="version">—</strong></div>
+<div><span>Reporting / configured</span><strong id="counts">—</strong></div>
+</div>
+<div id="categories" class="categories" aria-label="Weather category counts"></div>
+<div class="toolbar">
+<label>Find an airport <input id="search" type="search" placeholder="ICAO code"></label>
+<label>Simulator scenario
+<select id="scenario"><option value="normal">Normal</option><option value="offline">Network interruption</option><option value="missing">Missing reports</option><option value="expired">Expired reports</option></select></label>
+<button type="button" data-action="refresh">Request refresh</button>
+<button type="button" data-action="restart">Restart simulator</button>
+</div>
+<div id="banks" class="bank-grid"></div>
+</section>
+<section id="configuration" aria-labelledby="config-title" class="panel">
+<div class="section-head"><div><p class="eyebrow">CONTROLLER SETUP</p><h2 id="config-title">Map configuration</h2></div><output id="power"></output></div>
+<p>Enter one airport per row in physical LED order. Use up to 50 unique airports across all four banks.</p>
+<form id="config">
+<div class="bank-grid">
+<label>Bank A · GPIO 21<textarea name="METAR_BANK_A" rows="5" maxlength="400"></textarea></label>
+<label>Bank B · GPIO 22<textarea name="METAR_BANK_B" rows="5" maxlength="400"></textarea></label>
+<label>Bank C · GPIO 19<textarea name="METAR_BANK_C" rows="5" maxlength="400"></textarea></label>
+<label>Bank D · GPIO 23<textarea name="METAR_BANK_D" rows="5" maxlength="400"></textarea></label>
+</div>
+<div class="controls">
+<label>Mode<select name="METAR_MODE"><option value="demo">Demonstration</option><option value="live">Live NOAA</option><option value="diagnostic">LED diagnostic</option></select></label>
+<label>Brightness (%) <input name="METAR_BRIGHTNESS_PERCENT" type="number" min="1" max="100" required></label>
+<label>LED current budget (mA) <input name="METAR_LED_BUDGET_MA" type="number" min="200" max="3000" required></label>
+<label>Poll interval (seconds) <input name="METAR_POLL_SECONDS" type="number" min="60" max="900" required></label>
+<label>Maximum age (minutes) <input name="METAR_MAX_AGE_MINUTES" type="number" min="30" max="360" required></label>
+<label>Thunderstorm pulse<select name="METAR_THUNDERSTORMS" data-number><option value="0">Off</option><option value="1">Amber pulse</option></select></label>
+<label>Diagnostic bank<select name="METAR_TEST_BANK"><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+<label>Diagnostic pixel (0 = bank) <input name="METAR_TEST_PIXEL" type="number" min="0" max="50" required></label>
+</div>
+<div class="toolbar">
+<button type="submit" class="primary">Save configuration</button>
+<button type="button" id="backup">Download backup</button>
+<button type="button" id="restore">Restore backup</button>
+<button type="button" id="export">Export device settings</button>
+<input id="file" type="file" accept=".json,application/json" hidden>
+</div>
+<p role="status" id="feedback"></p>
+</form>
+</section>
+<section id="support" aria-labelledby="support-title" class="panel">
+<h2 id="support-title">Support and updates</h2>
+<p>The overview operates a virtual controller. Read a physical controller’s status over USB below, or use the serial console. Apply exported settings and firmware updates using the USB workflow in the owner’s manual.</p>
+<div class="toolbar"><button id="device-connect" type="button">Connect USB status</button><button id="device-disconnect" type="button" disabled>Disconnect USB</button></div>
+<p id="device-status" role="status">Physical controller disconnected.</p>
+<p>Read-only USB monitoring in supported desktop browsers. Disconnect LED and external power before connecting USB.</p>
+<details><summary>Connection and weather troubleshooting</summary><p>In live mode, “NOAA unreachable” means the simulator could not obtain an HTTP response. Check internet access and DNS. An available NOAA connection can still return missing observations for individual airports. See the diagnostic log below for poll errors.</p></details>
+<details><summary>Diagnostic log</summary><pre id="logs">No recent poll errors.</pre></details>
+</section>
+</main>
+<footer class="shell">Supplementary weather display only. Use official aviation weather briefings for flight planning.</footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+Part name / description,Mfg P/N,DigiKey P/N,Qty
+"Rev D printed enclosure base, generic lid and wiring sled; PLA for unpowered fit testing",Custom CAD,Not purchased,1
+PLA filament for prototype; PETG or suitable material if thermal tests require,Existing filament,Not purchased,1
+"WS2812B 5 V addressable RGB wired pixels, 50 target; customer supplied; verify variant and wire rating",Seller variant TBD,Customer supplied,50
+Insulated heat-shrink tubing assortment and solder (use existing shop supplies; otherwise source after checking wire diameter),Shop supplies,On hand / TBD,1
+"Printed 24 × 36 in map, backing, frame and LED retainers (customer supplies; fit to actual pixels)",Custom / customer supplied,Customer supplied,1
+"M2 x 12 mm nylon PCB mounting screws; candidate, verify head and thread engagement",TBD,TBD,4
+M2 nylon matching nuts; verify fit,TBD,TBD,4
+20 AWG rated insulated pigtail wire for controller terminals; length to suit,TBD,TBD,As needed

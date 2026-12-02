@@ -1,0 +1,12 @@
+Part name / description,Mfg P/N,DigiKey P/N,Qty
+"Adafruit Sparkle Motion ESP32 controller, PCB antenna; assembled board",6100,1528-6100-ND,1
+"MEAN WELL external regulated 5 V DC, 5 A desktop adapter; center-positive 2.1 × 5.5 mm plug",GST40A05-P1J,1866-2138-ND,1
+"Inventus Power US grounded AC cord, NEMA 5-15P to IEC C13, 6 ft",67400-185-EB,EPS614-ND,1
+EDATEC USB-A to USB-C 1 m USB 2.0 data cable (omit if owned),ED-CAB-USBC,4555-ED-CAB-USBC-ND,1
+"Encore 18 AWG 3-conductor foil-shielded cable, per foot (verify routing/termination)",E2033S.41.10,6135-E2033S.41.10-DS-ND,15
+"Littelfuse inline MINI blade fuse holder, 18 AWG leads; one per 25-pixel branch",0FHM0003ZXJS,5346-0FHM0003ZXJS-ND,2
+Littelfuse MINI 2 A 32 VDC blade fuse; two fitted plus two spares,0297002.L,F4281-ND,4
+WAGO 3-position insulated lever splice; branch wiring and injection connections,221-413,2946-221-413-ND,8
+Panasonic 1000 µF 10 V radial capacitor; one across each LED bank power input,EEU-FR1A102,P124221-ND,2
+"Adafruit M3 × 4 mm brass heat-set inserts, bag of 50 (lid and printed cable clamps)",4255,1528-4255-ND,1
+Würth M3 × 6 mm nylon Phillips pan-head screw,97790603111,732-13704-ND,8

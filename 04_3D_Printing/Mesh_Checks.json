@@ -1,0 +1,55 @@
+{
+  "parts": {
+    "01_Base.stl": {
+      "size_mm": [
+        190.0,
+        159.0,
+        48.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1
+    },
+    "03_Wiring_Sled.stl": {
+      "size_mm": [
+        94.0,
+        105.0,
+        3.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1
+    },
+    "04_Optional_Insert_Test.stl": {
+      "size_mm": [
+        64.0,
+        17.0,
+        9.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1
+    },
+    "05_Optional_Board_Fit_Gauge.stl": {
+      "size_mm": [
+        64.0,
+        41.0,
+        27.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1
+    },
+    "02_Lid_Generic.stl": {
+      "size_mm": [
+        190.0,
+        135.0,
+        5.0
+      ],
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1
+    }
+  },
+  "note": "Public generic Rev D lid replaces personalized Rev E lid; mesh checks rerun below. Overlap values are historical Rev E measurements; Rev D intersections are separately recorded in geometry_checks.json."
+}

@@ -1,0 +1,118 @@
+{
+  "M101_Base": {
+    "valid_solid": true,
+    "bounding_box_mm": [
+      190.0,
+      159.0,
+      48.002
+    ],
+    "volume_mm3": 175261.1,
+    "watertight_mesh": true,
+    "consistent_winding": true,
+    "mesh_components": 1
+  },
+  "M102_Lid": {
+    "valid_solid": true,
+    "bounding_box_mm": [
+      190.0,
+      135.0,
+      5.012
+    ],
+    "volume_mm3": 75792.2,
+    "watertight_mesh": true,
+    "consistent_winding": true,
+    "mesh_components": 1
+  },
+  "M104_Harness_Sled": {
+    "valid_solid": true,
+    "bounding_box_mm": [
+      94.0,
+      105.0,
+      3.001
+    ],
+    "volume_mm3": 26560.0,
+    "watertight_mesh": true,
+    "consistent_winding": true,
+    "mesh_components": 1
+  },
+  "M105_Insert_Coupon": {
+    "valid_solid": true,
+    "bounding_box_mm": [
+      64.0,
+      17.0,
+      9.001
+    ],
+    "volume_mm3": 9512.4,
+    "watertight_mesh": true,
+    "consistent_winding": true,
+    "mesh_components": 1
+  },
+  "M106_Board_Fit_Gauge": {
+    "valid_solid": true,
+    "bounding_box_mm": [
+      64.0,
+      41.0,
+      27.001
+    ],
+    "volume_mm3": 9520.9,
+    "watertight_mesh": true,
+    "consistent_winding": true,
+    "mesh_components": 1
+  },
+  "board_vs_base": {
+    "tested_solids": 11,
+    "collisions": []
+  },
+  "board_vs_lid": {
+    "tested_solids": 0,
+    "collisions": []
+  },
+  "board_vs_harness": {
+    "tested_solids": 0,
+    "collisions": []
+  },
+  "base_vs_lid": 0.0,
+  "base_vs_harness": 0.0,
+  "harness_vs_lid": 0.0,
+  "source_board_holes_mm": [
+    [
+      48.26,
+      2.54
+    ],
+    [
+      48.26,
+      30.48
+    ],
+    [
+      2.54,
+      2.54
+    ],
+    [
+      2.54,
+      30.48
+    ]
+  ],
+  "base_holes_mm": [
+    [
+      8.04,
+      50.54
+    ],
+    [
+      53.76,
+      50.54
+    ],
+    [
+      8.04,
+      78.48
+    ],
+    [
+      53.76,
+      78.48
+    ]
+  ],
+  "board_origin_mm": [
+    5.5,
+    48,
+    9
+  ]
+}
